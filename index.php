@@ -55,8 +55,10 @@
                 for($i=0; $i<=10; $i++){
                     $resultado=$numero * $i;
                     echo "<tr><th>$numero * $i</th><th>$resultado</tr>";
-                    if($i/$i && $i/1){
-                    
+                    if($i%2===0){
+                    	echo "<tr style=background-color:blue><td>$numero * $i</td></tr>";									<td>$resultado</td></tr>";
+                    }else {
+                    	echo "<tr style=background-color:grey><td>$numero * $i</td></tr>";									<td>$resultado</td></tr>";
                     }
                 }
             }
