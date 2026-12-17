@@ -93,7 +93,15 @@ Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edi
         echo "</table>";
         
         ///    9.ARRAY ASOCIATIVO
-        
+        $lluvia = array(
+            "Lunes" => 24,
+            "Martes" => 576,
+            "Miércoles" => 56,
+            "Jueves" => 11,
+            "Viernes" => 68,
+            "Sábado" => 91,
+            "Domingo" => 45,
+        );
         
         ?>
     </body>
