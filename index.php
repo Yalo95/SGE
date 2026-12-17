@@ -1,3 +1,8 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Project/PHP/PHPProject.php to edit this template
+-->
 <html>
     <head>
         <meta charset="UTF-8">
@@ -45,7 +50,8 @@
                 echo"Buenas noches";
             }
           }*/
-            $numero=8;
+        //Me queda terminar el 5, y el 6 y 7.
+          /*  $numero=8;
             $resultado=0;
             echo "<h1>Tabla de multiplicar del: $numero</h1>";
             echo "<table>";
@@ -62,7 +68,33 @@
                     }
                 }
             }
-            multiplicacion($numero); 
+            multiplicacion($numero); */
+        
+        ///  8.ARRAY INDEXADO
+        $tiempo = array(
+            array(1,12,26),
+            array(2,11,24),
+            array(3,15,24)
+        );
+        /*echo " Día: ".$tiempo[0][0].", Temperatura mínima: ".$tiempo[0][1].", Temperatura máxima: ".$tiempo[0][2]."<br>";
+        echo " Día: ".$tiempo[1][0].", Temperatura mínima: ".$tiempo[1][1].", Temperatura máxima: ".$tiempo[1][2]."<br>";
+        echo " Día: ".$tiempo[2][0].", Temperatura mínima: ".$tiempo[2][1].", Temperatura máxima: ".$tiempo[2][2]."<br>";*/
+        
+        echo "<table>";
+        echo "<tr><th>Día</th><th>Temperatura máxima</th><th>Temperatura mínima</th></tr>";
+        
+        foreach ($tiempo as $fila){
+            echo "<tr>";
+            foreach($fila as $dato){
+                echo "<th>".$dato."</th>";
+            }
+            echo"</tr>";
+        }
+        echo "</table>";
+        
+        ///    9.ARRAY ASOCIATIVO
+        
+        
         ?>
     </body>
 </html>
